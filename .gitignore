@@ -1,0 +1,9 @@
+data/
+out/
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+*.safetensors
+*.bin
+*.pt

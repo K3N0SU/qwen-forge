@@ -1,0 +1,24 @@
+{
+  "http": {
+    "method": "500/500",
+    "target": "500/500",
+    "host": "500/500",
+    "status_code": "128/128"
+  },
+  "dns": {
+    "qname": "1194/1194",
+    "rcode_num": "594/594",
+    "transaction_id": "1194/1194",
+    "ancount": "1194/1194"
+  },
+  "mqtt": {
+    "topic": "489/489",
+    "client_id": "244/244",
+    "keep_alive": "350/350",
+    "packet_id": "1490/1490"
+  },
+  "tls": {
+    "sni": "266/266",
+    "cipher_suite_count": "266/266"
+  }
+}
